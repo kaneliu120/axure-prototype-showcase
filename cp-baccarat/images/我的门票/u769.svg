@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="150px" height="28px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="BGPattern" patternUnits="userSpaceOnUse" alignment="0 0" imageRepeat="None" />
+  </defs>
+  <g transform="matrix(1 0 0 1 -599 -203 )">
+    <path d="M 0 24  L 0 4  C 0 1.7599999999999998  1.76 0  4 0  L 150 0  L 150 28  L 4 28  C 1.76 28  0 26.240000000000002  0 24  Z M 1 24  L 1 4  C 1 2.32  2.32 1  4 1  L 150 1  L 150 27  L 4 27  C 2.32 27  1 25.68  1 24  Z " fill-rule="nonzero" fill="rgba(255, 255, 255, 1)" stroke="none" transform="matrix(1 0 0 1 599 203 )" class="fill" />
+    <path d="M 150 27  L 4 27  C 2.32 27  1 25.68  1 24  L 1 4  C 1 2.32  2.32 1  4 1  L 150 1  " stroke-width="2" stroke-dasharray="0" stroke="rgba(255, 255, 255, 0)" fill="none" transform="matrix(1 0 0 1 599 203 )" class="stroke" />
+  </g>
+</svg>
